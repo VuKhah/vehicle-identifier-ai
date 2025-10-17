@@ -1,0 +1,5 @@
+{
+  "name": "Vehicle Identifier AI",
+  "description": "An application that uses AI to identify key characteristics of a vehicle from an uploaded image, such as its make, model, color, and more. Results are provided in Vietnamese.",
+  "requestFramePermissions": []
+}
